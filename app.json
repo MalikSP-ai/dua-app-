@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Dua App",
+    "slug": "dua-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.duaapp.prayers"
+    },
+    "android": {
+      "package": "com.duaapp.prayers"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "dua-app",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "73086f8d-dba0-4eec-b0e0-2ec02cd7f5c1"
+      }
+    }
+  }
+}
